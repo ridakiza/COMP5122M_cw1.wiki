@@ -17,7 +17,7 @@ For Education mapping.docx (https://github.com/user-attachments/files/34223544/F
 ## Where the mapping lives
  
 - **Excel mapping sheet:** lists every country's education codes with the level assigned to each and notes on borderline cases. This is the reference for *why* each code got its level.
-https://1drv.ms/x/c/f2abc80d1b73f7fc/IQCAHqn0DhUFR5r2zwcvYdPMAXTagg53xmSJpL83_WHBj1c?e=cVP6yh
+https://1drv.ms/x/c/f2abc80d1b73f7fc/IQCAHqn0DhUFR5r2zwcvYdPMAcAq_CUtvIu7kUwFL8fVRMA?e=BMW2jL
 
 - **`src/education.py`:** the script that applies the mapping. The ranges in its `EDU_MAP` dictionary must match the Excel sheet.
 
